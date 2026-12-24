@@ -1,0 +1,321 @@
+:root {
+  --ink: #17324d;
+  --wall: #ffe27a;
+  --display: "Mochiy Pop One", "Hiragino Maru Gothic ProN", sans-serif;
+  --body: "M PLUS 1p", "Hiragino Sans", "Noto Sans JP", sans-serif;
+
+  /* 固定ヘッダーの高さ。本文の余白は常に --header なので、細くなっても並びはずれない */
+  --header: 150px;
+  --header-slim: 76px;
+  --logo: 104px;
+  --logo-slim: 58px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+html {
+  background: var(--ink);
+  scroll-padding-top: calc(var(--header-slim) + 16px);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding-top: var(--header);
+  background: var(--wall);
+  color: var(--ink);
+  font: 500 14px/1.6 var(--body);
+}
+
+h1,
+h2 {
+  font-family: var(--display);
+  font-weight: 400;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 1120px;
+  margin-inline: auto;
+  padding-inline: 12px;
+}
+
+/* ヘッダー */
+
+.site-header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 10;
+  height: var(--header);
+  background: var(--wall);
+  border-bottom: 14px solid var(--ink);
+  transition: height 0.2s;
+}
+
+.site-header .wrap {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  height: 100%;
+}
+
+.logo {
+  flex: none;
+  width: auto;
+  height: var(--logo);
+  transition: height 0.2s;
+}
+
+h1 {
+  font-size: clamp(26px, 5vw, 48px);
+  line-height: 1.2;
+}
+
+.lead {
+  margin-top: 6px;
+  font-size: 15px;
+}
+
+.site-header.slim {
+  height: var(--header-slim);
+  border-bottom-width: 10px;
+}
+
+.slim .logo {
+  height: var(--logo-slim);
+}
+
+.slim h1 {
+  font-size: 24px;
+}
+
+.slim .lead {
+  display: none;
+}
+
+/* 個室 */
+
+main {
+  flex: 1;
+  padding-bottom: 34px;
+}
+
+.stalls {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 30px 10px;
+  padding: 0;
+  list-style: none;
+}
+
+.stall {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  background: #8a6a35;
+  border: solid var(--ink);
+  border-width: 0 3px 3px;
+  perspective: 900px;
+}
+
+/* ドアの足 */
+.stall::after {
+  content: "";
+  position: absolute;
+  inset: auto 10px -18px;
+  height: 15px;
+  border: solid var(--ink);
+  border-width: 0 5px;
+}
+
+.door {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 12px 10px 14px;
+  background: var(--door);
+  color: inherit;
+  text-decoration: none;
+  transform-origin: left;
+  transition: transform 0.25s;
+}
+
+.door:focus-visible,
+.door.occupied {
+  transform: rotateY(24deg);
+}
+
+@media (hover: hover) {
+  a.door:hover {
+    transform: rotateY(24deg);
+  }
+}
+
+.door:focus-visible {
+  outline: 4px solid #0b57d0;
+  outline-offset: -4px;
+}
+
+.thumb {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border: 3px solid var(--ink);
+  border-radius: 6px;
+}
+
+.title {
+  margin: 10px 0 4px;
+  font-size: 16px;
+  line-height: 1.35;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.description {
+  flex: 1;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin-top: 10px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.lock {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 10px 2px 6px;
+  background: #fff;
+  border: 2px solid var(--ink);
+  border-radius: 99px;
+  font-family: var(--display);
+  font-weight: 400;
+}
+
+.lock::before {
+  content: "";
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #1f8bff;
+}
+
+.occupied .lock::before {
+  background: #e0252b;
+}
+
+.coming-soon {
+  align-items: center;
+  justify-content: center;
+  min-height: 150px;
+  background: #fff3c4;
+  font: 400 17px/1.7 var(--display);
+  text-align: center;
+}
+
+.notice {
+  padding: 24px 0;
+  font-size: 16px;
+}
+
+.notice a {
+  color: inherit;
+}
+
+/* フッター */
+
+.site-footer {
+  padding: 22px 0;
+  background: var(--ink);
+  color: var(--wall);
+}
+
+.site-footer a {
+  display: inline-block;
+  padding-block: 6px;
+  color: inherit;
+}
+
+@media (min-width: 760px) {
+  :root {
+    --header: 174px;
+    --header-slim: 84px;
+    --logo: 138px;
+    --logo-slim: 66px;
+  }
+
+  .slim h1 {
+    font-size: 30px;
+  }
+
+  .stalls {
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 34px 16px;
+  }
+
+  .door {
+    padding: 16px 14px;
+  }
+
+  .title {
+    font-size: 19px;
+  }
+
+  .description {
+    font-size: 14px;
+  }
+}
+
+/* 横向きのスマホなど高さの低い画面では、最初から細いヘッダーにする */
+@media (max-height: 480px) {
+  :root {
+    --header: 76px;
+    --header-slim: 76px;
+    --logo: 58px;
+    --logo-slim: 58px;
+  }
+
+  .site-header {
+    border-bottom-width: 10px;
+  }
+
+  h1,
+  .slim h1 {
+    font-size: 24px;
+  }
+
+  .lead {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-header,
+  .logo,
+  .door {
+    transition: none;
+  }
+
+  .door:focus-visible,
+  .door.occupied,
+  a.door:hover {
+    transform: none;
+  }
+}

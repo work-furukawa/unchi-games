@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>うんちゲームズ | すぐ遊べる暇つぶしゲーム</title>
+  <meta name="description" content="ブラウザですぐ遊べる、うんちの暇つぶしゲーム集。インストール不要、スマホでもPCでも。">
+  <meta name="theme-color" content="#ffe27a">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="うんちゲームズ">
+  <meta property="og:title" content="うんちゲームズ">
+  <meta property="og:description" content="ブラウザですぐ遊べる、うんちの暇つぶしゲーム集。">
+  <meta property="og:url" content="https://work-furukawa.github.io/unchi-games/">
+  <meta property="og:image" content="https://work-furukawa.github.io/unchi-games/img/ogp.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://work-furukawa.github.io/unchi-games/">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@500;800&family=Mochiy+Pop+One&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="wrap">
+      <img class="logo" src="img/logo.svg" alt="@艦長" width="1024" height="1330">
+      <div>
+        <h1>うんちゲームズ</h1>
+        <p class="lead">あいている個室へどうぞ。すぐ遊べる暇つぶしゲームです。</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <noscript>
+      <p class="notice">ゲームの一覧を表示するには、JavaScript を有効にしてください。<br>
+      <a href="https://github.com/work-furukawa?tab=repositories">GitHub からも各ゲームを開けます。</a></p>
+    </noscript>
+    <ul class="stalls" id="stalls"></ul>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>つくった人　艦長</p>
+      <p><a href="https://github.com/work-furukawa">GitHub でほかの開発も見る</a></p>
+    </div>
+  </footer>
+
+  <template id="stall">
+    <li class="stall">
+      <a class="door">
+        <img class="thumb" alt="" width="600" height="600">
+        <h2 class="title"></h2>
+        <p class="description"></p>
+        <p class="foot"><span class="lock" aria-hidden="true">あき</span><span class="devices"></span></p>
+      </a>
+    </li>
+  </template>
+  <template id="coming-soon">
+    <li class="stall">
+      <div class="door coming-soon">次のゲーム<br>準備中</div>
+    </li>
+  </template>
+</body>
+</html>

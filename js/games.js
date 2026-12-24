@@ -1,0 +1,56 @@
+// 紹介するゲームの一覧。公開した順に表示するので、新しいゲームは末尾に足す。
+// id はリポジトリ名。ゲームのURLとサムネイルのファイル名はここから決まる。
+export const games = [
+  {
+    id: 'unchi-catcher',
+    title: 'うんちキャッチャー',
+    description: '塀の上の動物が落とすうんちを、左右に動いて拾う。',
+    devices: 'スマホ・PC',
+    color: '#9fd3a8',
+  },
+  {
+    id: 'unchi-obstacle-course',
+    title: 'うんち障害物競争',
+    description: 'ジャンプでうんちをよけて、どこまで走れるかな？',
+    devices: 'スマホ横向き・PC',
+    color: '#f9c4d8',
+  },
+  {
+    id: 'unchi-pairs',
+    title: 'うんちペア',
+    description: '同じうんちを2枚つづけてタップ。全部流すまでのタイムに挑戦。',
+    devices: 'スマホ・PC',
+    color: '#a9dcd6',
+  },
+  {
+    id: 'unchi-shot',
+    title: 'うんちシュート',
+    description: '八方から迫るうんちを、スッポンで撃ちまくる。',
+    devices: 'スマホ・PC',
+    color: '#ff8f5c',
+  },
+  {
+    id: 'unchi-quick-tap',
+    title: 'うんちクイックタップ',
+    description: '消える前にタップ。小さいうんちほど高得点。',
+    devices: 'スマホ・PC',
+    color: '#b9e6a0',
+  },
+  {
+    id: 'unchi-mashing',
+    title: 'うんち連打',
+    description: '10秒から60秒、ひたすら連打。自己ベストをめざす。',
+    devices: 'スマホ・PC',
+    color: '#ff9fb8',
+  },
+  {
+    id: 'unchi-swipe',
+    title: 'うんちスワイプ',
+    description: 'スワイプ、長押し、円を描いてうんちをやっつける。',
+    devices: 'スマホ専用',
+    color: '#7cc4cc',
+  },
+];
+
+export const gameUrl = (id) => `https://work-furukawa.github.io/${id}/`;
+export const thumbPath = (id) => `img/thumbs/${id}.jpg`;
