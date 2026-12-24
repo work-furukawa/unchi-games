@@ -4,6 +4,18 @@
 
 **▶ 開く: https://work-furukawa.github.io/unchi-games/**
 
+## 紹介しているゲーム
+
+| ゲーム | リポジトリ |
+|---|---|
+| [うんちキャッチャー](https://work-furukawa.github.io/unchi-catcher/) | https://github.com/work-furukawa/unchi-catcher |
+| [うんち障害物競争](https://work-furukawa.github.io/unchi-obstacle-course/) | https://github.com/work-furukawa/unchi-obstacle-course |
+| [うんちペア](https://work-furukawa.github.io/unchi-pairs/) | https://github.com/work-furukawa/unchi-pairs |
+| [うんちシュート](https://work-furukawa.github.io/unchi-shot/) | https://github.com/work-furukawa/unchi-shot |
+| [うんちクイックタップ](https://work-furukawa.github.io/unchi-quick-tap/) | https://github.com/work-furukawa/unchi-quick-tap |
+| [うんち連打](https://work-furukawa.github.io/unchi-mashing/) | https://github.com/work-furukawa/unchi-mashing |
+| [うんちスワイプ](https://work-furukawa.github.io/unchi-swipe/) | https://github.com/work-furukawa/unchi-swipe |
+
 ## ゲームを追加する
 
 1. `js/games.js` の `games` の末尾に1件足す（公開した順に並びます）
@@ -19,7 +31,8 @@
    ```
 
 2. プレイ画面の画像を `img/thumbs/unchi-xxx.jpg` に置く（600×600 の JPEG）
-3. `npm test` で、記入漏れや画像の置き忘れがないか確認する
+3. この README の「紹介しているゲーム」に1行足す
+4. `npm test` で、記入漏れや画像の置き忘れがないか確認する
 
 HTML や CSS の変更は不要です。
 
