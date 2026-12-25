@@ -50,6 +50,13 @@ export const games = [
     devices: 'スマホ専用',
     color: '#7cc4cc',
   },
+  {
+    id: 'unchi-stab',
+    title: 'うんち刺し',
+    description: '落ちてくるうんちを、横から飛び出す棒で刺す。小さいほど高得点。',
+    devices: 'スマホ・PC',
+    color: '#c9b3f2',
+  },
 ];
 
 export const gameUrl = (id) => `https://work-furukawa.github.io/${id}/`;
