@@ -15,6 +15,7 @@
 | [うんちクイックタップ](https://work-furukawa.github.io/unchi-quick-tap/) | https://github.com/work-furukawa/unchi-quick-tap |
 | [うんち連打](https://work-furukawa.github.io/unchi-mashing/) | https://github.com/work-furukawa/unchi-mashing |
 | [うんちスワイプ](https://work-furukawa.github.io/unchi-swipe/) | https://github.com/work-furukawa/unchi-swipe |
+| [うんち刺し](https://work-furukawa.github.io/unchi-stab/) | https://github.com/work-furukawa/unchi-stab |
 
 ## ゲームを追加する
 
