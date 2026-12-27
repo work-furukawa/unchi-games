@@ -57,6 +57,13 @@ export const games = [
     devices: 'スマホ・PC',
     color: '#c9b3f2',
   },
+  {
+    id: 'unchi-insert',
+    title: 'うんち型合わせ',
+    description: 'うんちをドラッグして、同じ形の型にはめる。15秒から60秒の勝負。',
+    devices: 'スマホ・PC',
+    color: '#8fc1f5',
+  },
 ];
 
 export const gameUrl = (id) => `https://work-furukawa.github.io/${id}/`;
