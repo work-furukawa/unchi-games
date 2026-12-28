@@ -17,6 +17,7 @@
 | [うんちスワイプ](https://work-furukawa.github.io/unchi-swipe/) | https://github.com/work-furukawa/unchi-swipe |
 | [うんち刺し](https://work-furukawa.github.io/unchi-stab/) | https://github.com/work-furukawa/unchi-stab |
 | [うんち型合わせ](https://work-furukawa.github.io/unchi-insert/) | https://github.com/work-furukawa/unchi-insert |
+| [うんち飛行](https://work-furukawa.github.io/unchi-flight/) | https://github.com/work-furukawa/unchi-flight |
 
 ## ゲームを追加する
 
