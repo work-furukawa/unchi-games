@@ -64,6 +64,13 @@ export const games = [
     devices: 'スマホ・PC',
     color: '#8fc1f5',
   },
+  {
+    id: 'unchi-flight',
+    title: 'うんち飛行',
+    description: 'タップでふわっと浮いて、障害物をよけながらどこまでも飛ぶ。',
+    devices: 'スマホ・PC',
+    color: '#ffb65c',
+  },
 ];
 
 export const gameUrl = (id) => `https://work-furukawa.github.io/${id}/`;
