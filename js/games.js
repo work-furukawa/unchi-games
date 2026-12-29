@@ -71,6 +71,13 @@ export const games = [
     devices: 'スマホ・PC',
     color: '#ffb65c',
   },
+  {
+    id: 'unchi-stop',
+    title: 'うんちストップ',
+    description: '震えたお尻を刺して、うんちを止める。3回もらしたら終わり。',
+    devices: 'スマホ・PC',
+    color: '#f0a3e0',
+  },
 ];
 
 export const gameUrl = (id) => `https://work-furukawa.github.io/${id}/`;
