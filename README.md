@@ -19,6 +19,7 @@
 | [うんち型合わせ](https://work-furukawa.github.io/unchi-insert/) | https://github.com/work-furukawa/unchi-insert |
 | [うんち飛行](https://work-furukawa.github.io/unchi-flight/) | https://github.com/work-furukawa/unchi-flight |
 | [うんちストップ](https://work-furukawa.github.io/unchi-stop/) | https://github.com/work-furukawa/unchi-stop |
+| [うんち叩き](https://work-furukawa.github.io/unchi-whacks/) | https://github.com/work-furukawa/unchi-whacks |
 
 ## ゲームを追加する
 
