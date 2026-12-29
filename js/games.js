@@ -78,6 +78,13 @@ export const games = [
     devices: 'スマホ・PC',
     color: '#f0a3e0',
   },
+  {
+    id: 'unchi-whacks',
+    title: 'うんち叩き',
+    description: '飛び出すうんちを、引っ込む前に叩く。30秒でどれだけ叩ける？',
+    devices: 'スマホ・PC',
+    color: '#b5d94c',
+  },
 ];
 
 export const gameUrl = (id) => `https://work-furukawa.github.io/${id}/`;
