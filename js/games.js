@@ -92,6 +92,13 @@ export const games = [
     devices: 'スマホ・PC',
     color: '#e0bd92',
   },
+  {
+    id: 'unchi-which-one',
+    title: 'うんちどーれだ？',
+    description: '隙間を駆け抜けたうんちを当てる。何問続けて正解できるか。',
+    devices: 'スマホ・PC',
+    color: '#86dcb4',
+  },
 ];
 
 export const gameUrl = (id) => `https://work-furukawa.github.io/${id}/`;
