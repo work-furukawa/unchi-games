@@ -85,6 +85,13 @@ export const games = [
     devices: 'スマホ・PC',
     color: '#b5d94c',
   },
+  {
+    id: 'unchi-chicken-game',
+    title: 'うんちチキンレース',
+    description: '落ちてくるうんちを、顔ギリギリで止める。近いほど好記録。',
+    devices: 'スマホ・PC',
+    color: '#e0bd92',
+  },
 ];
 
 export const gameUrl = (id) => `https://work-furukawa.github.io/${id}/`;
