@@ -22,6 +22,7 @@
 | [うんち叩き](https://work-furukawa.github.io/unchi-whacks/) | https://github.com/work-furukawa/unchi-whacks |
 | [うんちチキンレース](https://work-furukawa.github.io/unchi-chicken-game/) | https://github.com/work-furukawa/unchi-chicken-game |
 | [うんちどーれだ？](https://work-furukawa.github.io/unchi-which-one/) | https://github.com/work-furukawa/unchi-which-one |
+| [うんち泳ぎ](https://work-furukawa.github.io/unchi-swim/) | https://github.com/work-furukawa/unchi-swim |
 
 ## ゲームを追加する
 

@@ -99,6 +99,13 @@ export const games = [
     devices: 'スマホ・PC',
     color: '#86dcb4',
   },
+  {
+    id: 'unchi-swim',
+    title: 'うんち泳ぎ',
+    description: '魚をよけて、海を遠くまで泳ぐ。20秒以内の息つぎを忘れずに。',
+    devices: 'スマホ・PC',
+    color: '#ff9d8a',
+  },
 ];
 
 export const gameUrl = (id) => `https://work-furukawa.github.io/${id}/`;
