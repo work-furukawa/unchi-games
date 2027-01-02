@@ -106,6 +106,13 @@ export const games = [
     devices: 'スマホ・PC',
     color: '#ff9d8a',
   },
+  {
+    id: 'unchi-sliding-puzzle',
+    title: 'うんちスライドパズル',
+    description: 'バラバラになったうんちの絵を揃える。絵は全部で100種類。',
+    devices: 'スマホ・PC',
+    color: '#a8b2f5',
+  },
 ];
 
 export const gameUrl = (id) => `https://work-furukawa.github.io/${id}/`;
